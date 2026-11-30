@@ -110,5 +110,4 @@ To rebuild figures, tables and the report (the report needs pandoc and tectonic)
 
 ## AI use
 
-Claude Code (Anthropic) was used extensively for code, analysis, figures and drafting. See the AI Use
-Statement in the report.
+Opus 4.6 was used extensively for code, analysis, figures and drafting.
