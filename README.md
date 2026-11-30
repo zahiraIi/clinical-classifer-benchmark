@@ -1,8 +1,6 @@
 # Do Classic Classifiers Still Win Across the Patient Journey?
 
-COGS 118A final project by Zahir Ali. A comparison in the style of Caruana and Niculescu-Mizil (2006):
-seven classic classifiers against **TabICLv2**, a pretrained tabular foundation model, on five clinical
-risk-prediction tasks from the UCI repository.
+A comparison in the style of Caruana and Niculescu-Mizil (2006): seven classic classifiers against **TabICLv2**, a pretrained tabular foundation model, on five clinical risk-prediction tasks from the UCI repository.
 
 **[Read the full report](report/draft.pdf)**
 
