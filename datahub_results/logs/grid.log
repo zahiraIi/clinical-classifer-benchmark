@@ -1,0 +1,790 @@
+Context: {'device': 'cuda', 'cpus': 8, 'max_epochs': 60, 'patience': 8}
+[1/405] rf        cdc         20% r0 116s train 0.8865 val 0.8668 test 0.8623
+[2/405] rf        cdc         20% r1 117s train 0.8728 val 0.8605 test 0.8651
+[3/405] rf        cdc         20% r2 117s train 0.8690 val 0.8610 test 0.8634
+[4/405] rf        cdc         50% r0 116s train 0.8729 val 0.8638 test 0.8647
+[5/405] rf        cdc         50% r1 118s train 0.8727 val 0.8633 test 0.8655
+[6/405] rf        cdc         50% r2 119s train 0.8895 val 0.8636 test 0.8645
+[7/405] rf        cdc         80% r0 114s train 0.8904 val 0.8653 test 0.8632
+[8/405] rf        cdc         80% r1 112s train 0.8914 val 0.8649 test 0.8628
+[9/405] rf        cdc         80% r2 113s train 0.8899 val 0.8652 test 0.8630
+[10/405] rf        mi          20% r0 cached
+[11/405] rf        mi          20% r1 100s train 1.0000 val 0.8471 test 0.8647
+[12/405] rf        mi          20% r2 99s train 1.0000 val 0.8559 test 0.8706
+[13/405] rf        mi          50% r0 110s train 1.0000 val 0.8729 test 0.8706
+[14/405] rf        mi          50% r1 110s train 0.9012 val 0.8635 test 0.8694
+[15/405] rf        mi          50% r2 109s train 1.0000 val 0.8647 test 0.8694
+[16/405] rf        mi          80% r0 111s train 1.0000 val 0.8735 test 0.8588
+[17/405] rf        mi          80% r1 111s train 1.0000 val 0.8713 test 0.8588
+[18/405] rf        mi          80% r2 110s train 0.9301 val 0.8713 test 0.8676
+[19/405] rf        support2    20% r0 107s train 0.9154 val 0.8116 test 0.8219
+[20/405] rf        support2    20% r1 109s train 0.8589 val 0.8292 test 0.8144
+[21/405] rf        support2    20% r2 109s train 1.0000 val 0.8320 test 0.8145
+[22/405] rf        support2    50% r0 cached
+[23/405] rf        support2    50% r1 108s train 0.8554 val 0.8245 test 0.8135
+[24/405] rf        support2    50% r2 106s train 1.0000 val 0.8232 test 0.8175
+[25/405] rf        support2    80% r0 115s train 0.9164 val 0.8225 test 0.8309
+[26/405] rf        support2    80% r1 114s train 0.8516 val 0.8251 test 0.8023
+[27/405] rf        support2    80% r2 115s train 1.0000 val 0.8217 test 0.8199
+[28/405] rf        sepsis      20% r0 115s train 0.9265 val 0.9265 test 0.9264
+[29/405] rf        sepsis      20% r1 114s train 0.9265 val 0.9265 test 0.9264
+[30/405] rf        sepsis      20% r2 114s train 0.9265 val 0.9265 test 0.9264
+[31/405] rf        sepsis      50% r0 121s train 0.9264 val 0.9264 test 0.9265
+[32/405] rf        sepsis      50% r1 123s train 0.9264 val 0.9264 test 0.9265
+[33/405] rf        sepsis      50% r2 123s train 0.9264 val 0.9264 test 0.9265
+[34/405] rf        sepsis      80% r0 124s train 0.9264 val 0.9264 test 0.9265
+[35/405] rf        sepsis      80% r1 124s train 0.9264 val 0.9264 test 0.9265
+[36/405] rf        sepsis      80% r2 124s train 0.9264 val 0.9264 test 0.9265
+[37/405] rf        diabetes130 20% r0 110s train 1.0000 val 0.8870 test 0.8871
+[38/405] rf        diabetes130 20% r1 112s train 0.8987 val 0.8872 test 0.8865
+[39/405] rf        diabetes130 20% r2 110s train 1.0000 val 0.8872 test 0.8872
+[40/405] rf        diabetes130 50% r0 149s train 1.0000 val 0.8872 test 0.8868
+[41/405] rf        diabetes130 50% r1 155s train 0.8952 val 0.8874 test 0.8872
+[42/405] rf        diabetes130 50% r2 149s train 1.0000 val 0.8872 test 0.8871
+[43/405] rf        diabetes130 80% r0 cached
+[44/405] rf        diabetes130 80% r1 202s train 1.0000 val 0.8873 test 0.8865
+[45/405] rf        diabetes130 80% r2 197s train 0.8872 val 0.8872 test 0.8872
+[46/405] xgboost   cdc         20% r0 69s train 0.8815 val 0.8665 test 0.8608
+[47/405] xgboost   cdc         20% r1 70s train 0.8750 val 0.8622 test 0.8626
+[48/405] xgboost   cdc         20% r2 70s train 0.8640 val 0.8618 test 0.8623
+[49/405] xgboost   cdc         50% r0 82s train 0.8679 val 0.8633 test 0.8661
+[50/405] xgboost   cdc         50% r1 82s train 0.8756 val 0.8630 test 0.8654
+[51/405] xgboost   cdc         50% r2 82s train 0.8645 val 0.8640 test 0.8634
+[52/405] xgboost   cdc         80% r0 88s train 0.8646 val 0.8648 test 0.8615
+[53/405] xgboost   cdc         80% r1 89s train 0.8695 val 0.8656 test 0.8622
+[54/405] xgboost   cdc         80% r2 89s train 0.8664 val 0.8652 test 0.8628
+[55/405] xgboost   mi          20% r0 cached
+[56/405] xgboost   mi          20% r1 45s train 0.8971 val 0.8500 test 0.8522
+[57/405] xgboost   mi          20% r2 44s train 0.9706 val 0.8706 test 0.8551
+[58/405] xgboost   mi          50% r0 55s train 0.9671 val 0.8835 test 0.8682
+[59/405] xgboost   mi          50% r1 56s train 0.9753 val 0.8659 test 0.8882
+[60/405] xgboost   mi          50% r2 55s train 0.9824 val 0.8894 test 0.8765
+[61/405] xgboost   mi          80% r0 62s train 1.0000 val 0.8882 test 0.8706
+[62/405] xgboost   mi          80% r1 63s train 1.0000 val 0.8765 test 0.8882
+[63/405] xgboost   mi          80% r2 63s train 0.9985 val 0.8860 test 0.8765
+[64/405] xgboost   support2    20% r0 74s train 0.8479 val 0.8072 test 0.8232
+[65/405] xgboost   support2    20% r1 73s train 0.9687 val 0.8292 test 0.8112
+[66/405] xgboost   support2    20% r2 73s train 0.9336 val 0.8270 test 0.8111
+[67/405] xgboost   support2    50% r0 cached
+[68/405] xgboost   support2    50% r1 91s train 0.9251 val 0.8238 test 0.8166
+[69/405] xgboost   support2    50% r2 91s train 0.8869 val 0.8203 test 0.8133
+[70/405] xgboost   support2    80% r0 103s train 0.8545 val 0.8232 test 0.8342
+[71/405] xgboost   support2    80% r1 102s train 0.8491 val 0.8266 test 0.8122
+[72/405] xgboost   support2    80% r2 102s train 0.8762 val 0.8213 test 0.8248
+[73/405] xgboost   sepsis      20% r0 70s train 0.9265 val 0.9265 test 0.9264
+[74/405] xgboost   sepsis      20% r1 70s train 0.9265 val 0.9265 test 0.9264
+[75/405] xgboost   sepsis      20% r2 70s train 0.9265 val 0.9265 test 0.9264
+[76/405] xgboost   sepsis      50% r0 75s train 0.9264 val 0.9264 test 0.9265
+[77/405] xgboost   sepsis      50% r1 75s train 0.9266 val 0.9265 test 0.9264
+[78/405] xgboost   sepsis      50% r2 75s train 0.9266 val 0.9264 test 0.9263
+[79/405] xgboost   sepsis      80% r0 77s train 0.9264 val 0.9264 test 0.9265
+[80/405] xgboost   sepsis      80% r1 77s train 0.9264 val 0.9264 test 0.9265
+[81/405] xgboost   sepsis      80% r2 80s train 0.9267 val 0.9265 test 0.9260
+[82/405] xgboost   diabetes130 20% r0 95s train 0.8902 val 0.8870 test 0.8869
+[83/405] xgboost   diabetes130 20% r1 93s train 0.8917 val 0.8872 test 0.8864
+[84/405] xgboost   diabetes130 20% r2 93s train 0.8992 val 0.8880 test 0.8859
+[85/405] xgboost   diabetes130 50% r0 120s train 0.8915 val 0.8881 test 0.8869
+[86/405] xgboost   diabetes130 50% r1 121s train 0.8921 val 0.8875 test 0.8872
+[87/405] xgboost   diabetes130 50% r2 122s train 0.8921 val 0.8879 test 0.8866
+[88/405] xgboost   diabetes130 80% r0 cached
+[89/405] xgboost   diabetes130 80% r1 142s train 0.8873 val 0.8873 test 0.8870
+[90/405] xgboost   diabetes130 80% r2 143s train 0.8929 val 0.8875 test 0.8872
+[91/405] svm       cdc         20% r0 9s train 0.9048 val 0.8643 test 0.8598
+[92/405] svm       cdc         20% r1 5s train 0.8608 val 0.8608 test 0.8606
+[93/405] svm       cdc         20% r2 6s train 0.8608 val 0.8608 test 0.8606
+[94/405] svm       cdc         50% r0 22s train 0.8682 val 0.8610 test 0.8625
+[95/405] svm       cdc         50% r1 21s train 0.8729 val 0.8614 test 0.8609
+[96/405] svm       cdc         50% r2 19s train 0.8606 val 0.8606 test 0.8607
+[97/405] svm       cdc         80% r0 20s train 0.8710 val 0.8620 test 0.8612
+[98/405] svm       cdc         80% r1 21s train 0.8706 val 0.8626 test 0.8612
+[99/405] svm       cdc         80% r2 22s train 0.8622 val 0.8610 test 0.8618
+[100/405] svm       mi          20% r0 cached
+[101/405] svm       mi          20% r1 0s train 0.8412 val 0.8412 test 0.8404
+[102/405] svm       mi          20% r2 0s train 0.8412 val 0.8412 test 0.8404
+[103/405] svm       mi          50% r0 1s train 0.9953 val 0.8671 test 0.8435
+[104/405] svm       mi          50% r1 1s train 0.8612 val 0.8506 test 0.8647
+[105/405] svm       mi          50% r2 1s train 0.8647 val 0.8600 test 0.8647
+[106/405] svm       mi          80% r0 2s train 0.9015 val 0.8662 test 0.8500
+[107/405] svm       mi          80% r1 2s train 0.8669 val 0.8610 test 0.8559
+[108/405] svm       mi          80% r2 2s train 0.8956 val 0.8669 test 0.8559
+[109/405] svm       support2    20% r0 3s train 0.8199 val 0.8149 test 0.8208
+[110/405] svm       support2    20% r1 3s train 0.8534 val 0.8276 test 0.8111
+[111/405] svm       support2    20% r2 3s train 0.8594 val 0.8276 test 0.8132
+[112/405] svm       support2    50% r0 cached
+[113/405] svm       support2    50% r1 11s train 0.8429 val 0.8225 test 0.8192
+[114/405] svm       support2    50% r2 11s train 0.8282 val 0.8199 test 0.8206
+[115/405] svm       support2    80% r0 25s train 0.8240 val 0.8178 test 0.8276
+[116/405] svm       support2    80% r1 25s train 0.8401 val 0.8241 test 0.8089
+[117/405] svm       support2    80% r2 25s train 0.8258 val 0.8208 test 0.8226
+[118/405] svm       sepsis      20% r0 2s train 0.9265 val 0.9265 test 0.9264
+[119/405] svm       sepsis      20% r1 3s train 0.9265 val 0.9265 test 0.9264
+[120/405] svm       sepsis      20% r2 3s train 0.9265 val 0.9265 test 0.9264
+[121/405] svm       sepsis      50% r0 11s train 0.9264 val 0.9264 test 0.9265
+[122/405] svm       sepsis      50% r1 11s train 0.9264 val 0.9264 test 0.9265
+[123/405] svm       sepsis      50% r2 11s train 0.9264 val 0.9264 test 0.9265
+[124/405] svm       sepsis      80% r0 7s train 0.9264 val 0.9264 test 0.9265
+[125/405] svm       sepsis      80% r1 8s train 0.9264 val 0.9264 test 0.9265
+[126/405] svm       sepsis      80% r2 8s train 0.9264 val 0.9264 test 0.9265
+[127/405] svm       diabetes130 20% r0 22s train 0.8870 val 0.8870 test 0.8872
+[128/405] svm       diabetes130 20% r1 22s train 0.8870 val 0.8870 test 0.8872
+[129/405] svm       diabetes130 20% r2 23s train 0.8872 val 0.8872 test 0.8872
+[130/405] svm       diabetes130 50% r0 101s train 0.9014 val 0.8875 test 0.8870
+[131/405] svm       diabetes130 50% r1 75s train 0.8872 val 0.8873 test 0.8871
+[132/405] svm       diabetes130 50% r2 90s train 0.8894 val 0.8876 test 0.8869
+[133/405] svm       diabetes130 80% r0 cached
+[134/405] svm       diabetes130 80% r1 79s train 0.8872 val 0.8873 test 0.8870
+[135/405] svm       diabetes130 80% r2 74s train 0.8871 val 0.8871 test 0.8872
+[136/405] knn       cdc         20% r0 1s train 0.8630 val 0.8625 test 0.8616
+[137/405] knn       cdc         20% r1 1s train 0.8608 val 0.8608 test 0.8608
+[138/405] knn       cdc         20% r2 1s train 0.8615 val 0.8615 test 0.8611
+[139/405] knn       cdc         50% r0 3s train 0.9998 val 0.8609 test 0.8614
+[140/405] knn       cdc         50% r1 3s train 0.8630 val 0.8610 test 0.8604
+[141/405] knn       cdc         50% r2 3s train 0.8623 val 0.8614 test 0.8608
+[142/405] knn       cdc         80% r0 3s train 0.8631 val 0.8611 test 0.8605
+[143/405] knn       cdc         80% r1 4s train 0.8617 val 0.8618 test 0.8615
+[144/405] knn       cdc         80% r2 4s train 0.8616 val 0.8612 test 0.8610
+[145/405] knn       mi          20% r0 cached
+[146/405] knn       mi          20% r1 0s train 0.8441 val 0.8412 test 0.8463
+[147/405] knn       mi          20% r2 0s train 0.8441 val 0.8441 test 0.8449
+[148/405] knn       mi          50% r0 0s train 0.8835 val 0.8565 test 0.8553
+[149/405] knn       mi          50% r1 0s train 0.8576 val 0.8506 test 0.8518
+[150/405] knn       mi          50% r2 0s train 0.8518 val 0.8447 test 0.8588
+[151/405] knn       mi          80% r0 1s train 0.9029 val 0.8559 test 0.8471
+[152/405] knn       mi          80% r1 0s train 1.0000 val 0.8537 test 0.8471
+[153/405] knn       mi          80% r2 0s train 0.8574 val 0.8522 test 0.8588
+[154/405] knn       support2    20% r0 1s train 0.7935 val 0.7809 test 0.7909
+[155/405] knn       support2    20% r1 1s train 0.8523 val 0.8001 test 0.7810
+[156/405] knn       support2    20% r2 1s train 0.8259 val 0.7990 test 0.7938
+[157/405] knn       support2    50% r0 cached
+[158/405] knn       support2    50% r1 2s train 1.0000 val 0.8007 test 0.7986
+[159/405] knn       support2    50% r2 2s train 1.0000 val 0.7992 test 0.7957
+[160/405] knn       support2    80% r0 3s train 1.0000 val 0.7983 test 0.8023
+[161/405] knn       support2    80% r1 2s train 0.8138 val 0.8049 test 0.7935
+[162/405] knn       support2    80% r2 2s train 0.8130 val 0.8031 test 0.8001
+[163/405] knn       sepsis      20% r0 1s train 0.9265 val 0.9265 test 0.9264
+[164/405] knn       sepsis      20% r1 1s train 0.9265 val 0.9265 test 0.9264
+[165/405] knn       sepsis      20% r2 1s train 0.9265 val 0.9265 test 0.9264
+[166/405] knn       sepsis      50% r0 3s train 0.9264 val 0.9264 test 0.9265
+[167/405] knn       sepsis      50% r1 2s train 0.9264 val 0.9264 test 0.9265
+[168/405] knn       sepsis      50% r2 2s train 0.9264 val 0.9264 test 0.9265
+[169/405] knn       sepsis      80% r0 4s train 0.9264 val 0.9264 test 0.9265
+[170/405] knn       sepsis      80% r1 4s train 0.9264 val 0.9264 test 0.9265
+[171/405] knn       sepsis      80% r2 4s train 0.9264 val 0.9264 test 0.9265
+[172/405] knn       diabetes130 20% r0 4s train 0.8865 val 0.8870 test 0.8871
+[173/405] knn       diabetes130 20% r1 4s train 0.8870 val 0.8870 test 0.8873
+[174/405] knn       diabetes130 20% r2 4s train 0.8872 val 0.8872 test 0.8870
+[175/405] knn       diabetes130 50% r0 9s train 0.8885 val 0.8878 test 0.8867
+[176/405] knn       diabetes130 50% r1 9s train 0.8872 val 0.8872 test 0.8871
+[177/405] knn       diabetes130 50% r2 9s train 0.8883 val 0.8874 test 0.8865
+[178/405] knn       diabetes130 80% r0 cached
+[179/405] knn       diabetes130 80% r1 13s train 0.8879 val 0.8874 test 0.8870
+[180/405] knn       diabetes130 80% r2 13s train 1.0000 val 0.8874 test 0.8872
+[181/405] logreg    cdc         20% r0 1s train 0.8645 val 0.8645 test 0.8609
+[182/405] logreg    cdc         20% r1 1s train 0.8650 val 0.8640 test 0.8610
+[183/405] logreg    cdc         20% r2 1s train 0.8635 val 0.8622 test 0.8607
+[184/405] logreg    cdc         50% r0 1s train 0.8628 val 0.8619 test 0.8628
+[185/405] logreg    cdc         50% r1 1s train 0.8616 val 0.8610 test 0.8615
+[186/405] logreg    cdc         50% r2 1s train 0.8633 val 0.8631 test 0.8608
+[187/405] logreg    cdc         80% r0 2s train 0.8629 val 0.8624 test 0.8585
+[188/405] logreg    cdc         80% r1 2s train 0.8624 val 0.8624 test 0.8585
+[189/405] logreg    cdc         80% r2 2s train 0.8622 val 0.8619 test 0.8625
+[190/405] logreg    mi          20% r0 cached
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+[191/405] logreg    mi          20% r1 65s train 0.8676 val 0.8500 test 0.8596
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/sklearn/svm/_base.py:1295: ConvergenceWarning: Liblinear failed to converge, increase the number of iterations.
+  warnings.warn(
+[192/405] logreg    mi          20% r2 177s train 0.8412 val 0.8412 test 0.8404
+[193/405] logreg    mi          50% r0 1s train 0.8941 val 0.8729 test 0.8659
+[194/405] logreg    mi          50% r1 3s train 0.8835 val 0.8624 test 0.8694
+[195/405] logreg    mi          50% r2 1s train 0.9012 val 0.8576 test 0.8635
+[196/405] logreg    mi          80% r0 4s train 0.8971 val 0.8750 test 0.8618
+[197/405] logreg    mi          80% r1 6s train 0.8934 val 0.8669 test 0.8706
+[198/405] logreg    mi          80% r2 2s train 0.8912 val 0.8713 test 0.8618
+[199/405] logreg    support2    20% r0 2s train 0.8182 val 0.8122 test 0.8197
+[200/405] logreg    support2    20% r1 2s train 0.8358 val 0.8265 test 0.8149
+[201/405] logreg    support2    20% r2 2s train 0.8424 val 0.8292 test 0.8137
+[202/405] logreg    support2    50% r0 cached
+[203/405] logreg    support2    50% r1 5s train 0.8275 val 0.8249 test 0.8137
+[204/405] logreg    support2    50% r2 4s train 0.8238 val 0.8212 test 0.8173
+[205/405] logreg    support2    80% r0 5s train 0.8218 val 0.8195 test 0.8336
+[206/405] logreg    support2    80% r1 7s train 0.8263 val 0.8241 test 0.8083
+[207/405] logreg    support2    80% r2 5s train 0.8215 val 0.8193 test 0.8237
+[208/405] logreg    sepsis      20% r0 0s train 0.9265 val 0.9265 test 0.9264
+[209/405] logreg    sepsis      20% r1 0s train 0.9265 val 0.9265 test 0.9264
+[210/405] logreg    sepsis      20% r2 0s train 0.9265 val 0.9265 test 0.9264
+[211/405] logreg    sepsis      50% r0 1s train 0.9264 val 0.9264 test 0.9265
+[212/405] logreg    sepsis      50% r1 1s train 0.9264 val 0.9264 test 0.9265
+[213/405] logreg    sepsis      50% r2 1s train 0.9264 val 0.9264 test 0.9265
+[214/405] logreg    sepsis      80% r0 1s train 0.9264 val 0.9264 test 0.9265
+[215/405] logreg    sepsis      80% r1 1s train 0.9264 val 0.9264 test 0.9265
+[216/405] logreg    sepsis      80% r2 1s train 0.9264 val 0.9264 test 0.9265
+[217/405] logreg    diabetes130 20% r0 6s train 0.8875 val 0.8878 test 0.8875
+[218/405] logreg    diabetes130 20% r1 6s train 0.8870 val 0.8870 test 0.8872
+[219/405] logreg    diabetes130 20% r2 6s train 0.8882 val 0.8880 test 0.8870
+[220/405] logreg    diabetes130 50% r0 13s train 0.8883 val 0.8878 test 0.8865
+[221/405] logreg    diabetes130 50% r1 13s train 0.8874 val 0.8875 test 0.8873
+[222/405] logreg    diabetes130 50% r2 13s train 0.8884 val 0.8882 test 0.8862
+[223/405] logreg    diabetes130 80% r0 cached
+[224/405] logreg    diabetes130 80% r1 16s train 0.8875 val 0.8875 test 0.8867
+[225/405] logreg    diabetes130 80% r2 19s train 0.8874 val 0.8874 test 0.8872
+[226/405] mlp       cdc         20% r0 112s train 0.8750 val 0.8658 test 0.8617
+[227/405] mlp       cdc         20% r1 108s train 0.8722 val 0.8647 test 0.8643
+[228/405] mlp       cdc         20% r2 101s train 0.8632 val 0.8635 test 0.8622
+[229/405] mlp       cdc         50% r0 192s train 0.8655 val 0.8618 test 0.8638
+[230/405] mlp       cdc         50% r1 217s train 0.8606 val 0.8641 test 0.8607
+[231/405] mlp       cdc         50% r2 205s train 0.8678 val 0.8642 test 0.8630
+[232/405] mlp       cdc         80% r0 289s train 0.8674 val 0.8641 test 0.8608
+[233/405] mlp       cdc         80% r1 314s train 0.8686 val 0.8654 test 0.8590
+[234/405] mlp       cdc         80% r2 337s train 0.8677 val 0.8640 test 0.8630
+[235/405] mlp       mi          20% r0 cached
+[236/405] mlp       mi          20% r1 43s train 0.8794 val 0.8471 test 0.8596
+[237/405] mlp       mi          20% r2 48s train 0.9353 val 0.8441 test 0.8684
+[238/405] mlp       mi          50% r0 78s train 0.9294 val 0.8718 test 0.8565
+[239/405] mlp       mi          50% r1 81s train 0.9294 val 0.8565 test 0.8729
+[240/405] mlp       mi          50% r2 81s train 0.9553 val 0.8706 test 0.8635
+[241/405] mlp       mi          80% r0 96s train 0.9228 val 0.8699 test 0.8529
+[242/405] mlp       mi          80% r1 105s train 0.9287 val 0.8669 test 0.8735
+[243/405] mlp       mi          80% r2 95s train 0.9176 val 0.8713 test 0.8588
+[244/405] mlp       support2    20% r0 99s train 0.8309 val 0.8100 test 0.8197
+[245/405] mlp       support2    20% r1 123s train 0.8512 val 0.8270 test 0.8155
+[246/405] mlp       support2    20% r2 123s train 0.8572 val 0.8292 test 0.8103
+[247/405] mlp       support2    50% r0 cached
+[248/405] mlp       support2    50% r1 112s train 0.8363 val 0.8249 test 0.8144
+[249/405] mlp       support2    50% r2 113s train 0.8337 val 0.8216 test 0.8148
+[250/405] mlp       support2    80% r0 125s train 0.8317 val 0.8197 test 0.8347
+[251/405] mlp       support2    80% r1 135s train 0.8379 val 0.8245 test 0.8067
+[252/405] mlp       support2    80% r2 150s train 0.8384 val 0.8213 test 0.8221
+[253/405] mlp       sepsis      20% r0 170s train 0.9265 val 0.9265 test 0.9264
+[254/405] mlp       sepsis      20% r1 105s train 0.9265 val 0.9265 test 0.9264
+[255/405] mlp       sepsis      20% r2 151s train 0.9265 val 0.9265 test 0.9264
+[256/405] mlp       sepsis      50% r0 215s train 0.9264 val 0.9264 test 0.9265
+[257/405] mlp       sepsis      50% r1 295s train 0.9264 val 0.9264 test 0.9265
+[258/405] mlp       sepsis      50% r2 300s train 0.9264 val 0.9264 test 0.9265
+[259/405] mlp       sepsis      80% r0 467s train 0.9264 val 0.9264 test 0.9265
+[260/405] mlp       sepsis      80% r1 523s train 0.9264 val 0.9264 test 0.9265
+[261/405] mlp       sepsis      80% r2 546s train 0.9264 val 0.9264 test 0.9265
+[262/405] mlp       diabetes130 20% r0 104s train 0.8883 val 0.8873 test 0.8875
+[263/405] mlp       diabetes130 20% r1 101s train 0.8880 val 0.8877 test 0.8875
+[264/405] mlp       diabetes130 20% r2 83s train 0.8882 val 0.8872 test 0.8874
+[265/405] mlp       diabetes130 50% r0 174s train 0.8882 val 0.8878 test 0.8870
+[266/405] mlp       diabetes130 50% r1 193s train 0.8874 val 0.8873 test 0.8871
+[267/405] mlp       diabetes130 50% r2 159s train 0.8886 val 0.8877 test 0.8864
+[268/405] mlp       diabetes130 80% r0 cached
+[269/405] mlp       diabetes130 80% r1 284s train 0.8880 val 0.8874 test 0.8872
+Context: {'device': 'cuda', 'cpus': 8, 'max_epochs': 60, 'patience': 8}
+[1/405] rf        cdc         20% r0 cached
+[2/405] rf        cdc         20% r1 cached
+[3/405] rf        cdc         20% r2 cached
+[4/405] rf        cdc         50% r0 cached
+[5/405] rf        cdc         50% r1 cached
+[6/405] rf        cdc         50% r2 cached
+[7/405] rf        cdc         80% r0 cached
+[8/405] rf        cdc         80% r1 cached
+[9/405] rf        cdc         80% r2 cached
+[10/405] rf        mi          20% r0 cached
+[11/405] rf        mi          20% r1 cached
+[12/405] rf        mi          20% r2 cached
+[13/405] rf        mi          50% r0 cached
+[14/405] rf        mi          50% r1 cached
+[15/405] rf        mi          50% r2 cached
+[16/405] rf        mi          80% r0 cached
+[17/405] rf        mi          80% r1 cached
+[18/405] rf        mi          80% r2 cached
+[19/405] rf        support2    20% r0 cached
+[20/405] rf        support2    20% r1 cached
+[21/405] rf        support2    20% r2 cached
+[22/405] rf        support2    50% r0 cached
+[23/405] rf        support2    50% r1 cached
+[24/405] rf        support2    50% r2 cached
+[25/405] rf        support2    80% r0 cached
+[26/405] rf        support2    80% r1 cached
+[27/405] rf        support2    80% r2 cached
+[28/405] rf        sepsis      20% r0 cached
+[29/405] rf        sepsis      20% r1 cached
+[30/405] rf        sepsis      20% r2 cached
+[31/405] rf        sepsis      50% r0 cached
+[32/405] rf        sepsis      50% r1 cached
+[33/405] rf        sepsis      50% r2 cached
+[34/405] rf        sepsis      80% r0 cached
+[35/405] rf        sepsis      80% r1 cached
+[36/405] rf        sepsis      80% r2 cached
+[37/405] rf        diabetes130 20% r0 cached
+[38/405] rf        diabetes130 20% r1 cached
+[39/405] rf        diabetes130 20% r2 cached
+[40/405] rf        diabetes130 50% r0 cached
+[41/405] rf        diabetes130 50% r1 cached
+[42/405] rf        diabetes130 50% r2 cached
+[43/405] rf        diabetes130 80% r0 cached
+[44/405] rf        diabetes130 80% r1 cached
+[45/405] rf        diabetes130 80% r2 cached
+[46/405] xgboost   cdc         20% r0 cached
+[47/405] xgboost   cdc         20% r1 cached
+[48/405] xgboost   cdc         20% r2 cached
+[49/405] xgboost   cdc         50% r0 cached
+[50/405] xgboost   cdc         50% r1 cached
+[51/405] xgboost   cdc         50% r2 cached
+[52/405] xgboost   cdc         80% r0 cached
+[53/405] xgboost   cdc         80% r1 cached
+[54/405] xgboost   cdc         80% r2 cached
+[55/405] xgboost   mi          20% r0 cached
+[56/405] xgboost   mi          20% r1 cached
+[57/405] xgboost   mi          20% r2 cached
+[58/405] xgboost   mi          50% r0 cached
+[59/405] xgboost   mi          50% r1 cached
+[60/405] xgboost   mi          50% r2 cached
+[61/405] xgboost   mi          80% r0 cached
+[62/405] xgboost   mi          80% r1 cached
+[63/405] xgboost   mi          80% r2 cached
+[64/405] xgboost   support2    20% r0 cached
+[65/405] xgboost   support2    20% r1 cached
+[66/405] xgboost   support2    20% r2 cached
+[67/405] xgboost   support2    50% r0 cached
+[68/405] xgboost   support2    50% r1 cached
+[69/405] xgboost   support2    50% r2 cached
+[70/405] xgboost   support2    80% r0 cached
+[71/405] xgboost   support2    80% r1 cached
+[72/405] xgboost   support2    80% r2 cached
+[73/405] xgboost   sepsis      20% r0 cached
+[74/405] xgboost   sepsis      20% r1 cached
+[75/405] xgboost   sepsis      20% r2 cached
+[76/405] xgboost   sepsis      50% r0 cached
+[77/405] xgboost   sepsis      50% r1 cached
+[78/405] xgboost   sepsis      50% r2 cached
+[79/405] xgboost   sepsis      80% r0 cached
+[80/405] xgboost   sepsis      80% r1 cached
+[81/405] xgboost   sepsis      80% r2 cached
+[82/405] xgboost   diabetes130 20% r0 cached
+[83/405] xgboost   diabetes130 20% r1 cached
+[84/405] xgboost   diabetes130 20% r2 cached
+[85/405] xgboost   diabetes130 50% r0 cached
+[86/405] xgboost   diabetes130 50% r1 cached
+[87/405] xgboost   diabetes130 50% r2 cached
+[88/405] xgboost   diabetes130 80% r0 cached
+[89/405] xgboost   diabetes130 80% r1 cached
+[90/405] xgboost   diabetes130 80% r2 cached
+[91/405] svm       cdc         20% r0 cached
+[92/405] svm       cdc         20% r1 cached
+[93/405] svm       cdc         20% r2 cached
+[94/405] svm       cdc         50% r0 cached
+[95/405] svm       cdc         50% r1 cached
+[96/405] svm       cdc         50% r2 cached
+[97/405] svm       cdc         80% r0 cached
+[98/405] svm       cdc         80% r1 cached
+[99/405] svm       cdc         80% r2 cached
+[100/405] svm       mi          20% r0 cached
+[101/405] svm       mi          20% r1 cached
+[102/405] svm       mi          20% r2 cached
+[103/405] svm       mi          50% r0 cached
+[104/405] svm       mi          50% r1 cached
+[105/405] svm       mi          50% r2 cached
+[106/405] svm       mi          80% r0 cached
+[107/405] svm       mi          80% r1 cached
+[108/405] svm       mi          80% r2 cached
+[109/405] svm       support2    20% r0 cached
+[110/405] svm       support2    20% r1 cached
+[111/405] svm       support2    20% r2 cached
+[112/405] svm       support2    50% r0 cached
+[113/405] svm       support2    50% r1 cached
+[114/405] svm       support2    50% r2 cached
+[115/405] svm       support2    80% r0 cached
+[116/405] svm       support2    80% r1 cached
+[117/405] svm       support2    80% r2 cached
+[118/405] svm       sepsis      20% r0 cached
+[119/405] svm       sepsis      20% r1 cached
+[120/405] svm       sepsis      20% r2 cached
+[121/405] svm       sepsis      50% r0 cached
+[122/405] svm       sepsis      50% r1 cached
+[123/405] svm       sepsis      50% r2 cached
+[124/405] svm       sepsis      80% r0 cached
+[125/405] svm       sepsis      80% r1 cached
+[126/405] svm       sepsis      80% r2 cached
+[127/405] svm       diabetes130 20% r0 cached
+[128/405] svm       diabetes130 20% r1 cached
+[129/405] svm       diabetes130 20% r2 cached
+[130/405] svm       diabetes130 50% r0 cached
+[131/405] svm       diabetes130 50% r1 cached
+[132/405] svm       diabetes130 50% r2 cached
+[133/405] svm       diabetes130 80% r0 cached
+[134/405] svm       diabetes130 80% r1 cached
+[135/405] svm       diabetes130 80% r2 cached
+[136/405] knn       cdc         20% r0 cached
+[137/405] knn       cdc         20% r1 cached
+[138/405] knn       cdc         20% r2 cached
+[139/405] knn       cdc         50% r0 cached
+[140/405] knn       cdc         50% r1 cached
+[141/405] knn       cdc         50% r2 cached
+[142/405] knn       cdc         80% r0 cached
+[143/405] knn       cdc         80% r1 cached
+[144/405] knn       cdc         80% r2 cached
+[145/405] knn       mi          20% r0 cached
+[146/405] knn       mi          20% r1 cached
+[147/405] knn       mi          20% r2 cached
+[148/405] knn       mi          50% r0 cached
+[149/405] knn       mi          50% r1 cached
+[150/405] knn       mi          50% r2 cached
+[151/405] knn       mi          80% r0 cached
+[152/405] knn       mi          80% r1 cached
+[153/405] knn       mi          80% r2 cached
+[154/405] knn       support2    20% r0 cached
+[155/405] knn       support2    20% r1 cached
+[156/405] knn       support2    20% r2 cached
+[157/405] knn       support2    50% r0 cached
+[158/405] knn       support2    50% r1 cached
+[159/405] knn       support2    50% r2 cached
+[160/405] knn       support2    80% r0 cached
+[161/405] knn       support2    80% r1 cached
+[162/405] knn       support2    80% r2 cached
+[163/405] knn       sepsis      20% r0 cached
+[164/405] knn       sepsis      20% r1 cached
+[165/405] knn       sepsis      20% r2 cached
+[166/405] knn       sepsis      50% r0 cached
+[167/405] knn       sepsis      50% r1 cached
+[168/405] knn       sepsis      50% r2 cached
+[169/405] knn       sepsis      80% r0 cached
+[170/405] knn       sepsis      80% r1 cached
+[171/405] knn       sepsis      80% r2 cached
+[172/405] knn       diabetes130 20% r0 cached
+[173/405] knn       diabetes130 20% r1 cached
+[174/405] knn       diabetes130 20% r2 cached
+[175/405] knn       diabetes130 50% r0 cached
+[176/405] knn       diabetes130 50% r1 cached
+[177/405] knn       diabetes130 50% r2 cached
+[178/405] knn       diabetes130 80% r0 cached
+[179/405] knn       diabetes130 80% r1 cached
+[180/405] knn       diabetes130 80% r2 cached
+[181/405] logreg    cdc         20% r0 cached
+[182/405] logreg    cdc         20% r1 cached
+[183/405] logreg    cdc         20% r2 cached
+[184/405] logreg    cdc         50% r0 cached
+[185/405] logreg    cdc         50% r1 cached
+[186/405] logreg    cdc         50% r2 cached
+[187/405] logreg    cdc         80% r0 cached
+[188/405] logreg    cdc         80% r1 cached
+[189/405] logreg    cdc         80% r2 cached
+[190/405] logreg    mi          20% r0 cached
+[191/405] logreg    mi          20% r1 cached
+[192/405] logreg    mi          20% r2 cached
+[193/405] logreg    mi          50% r0 cached
+[194/405] logreg    mi          50% r1 cached
+[195/405] logreg    mi          50% r2 cached
+[196/405] logreg    mi          80% r0 cached
+[197/405] logreg    mi          80% r1 cached
+[198/405] logreg    mi          80% r2 cached
+[199/405] logreg    support2    20% r0 cached
+[200/405] logreg    support2    20% r1 cached
+[201/405] logreg    support2    20% r2 cached
+[202/405] logreg    support2    50% r0 cached
+[203/405] logreg    support2    50% r1 cached
+[204/405] logreg    support2    50% r2 cached
+[205/405] logreg    support2    80% r0 cached
+[206/405] logreg    support2    80% r1 cached
+[207/405] logreg    support2    80% r2 cached
+[208/405] logreg    sepsis      20% r0 cached
+[209/405] logreg    sepsis      20% r1 cached
+[210/405] logreg    sepsis      20% r2 cached
+[211/405] logreg    sepsis      50% r0 cached
+[212/405] logreg    sepsis      50% r1 cached
+[213/405] logreg    sepsis      50% r2 cached
+[214/405] logreg    sepsis      80% r0 cached
+[215/405] logreg    sepsis      80% r1 cached
+[216/405] logreg    sepsis      80% r2 cached
+[217/405] logreg    diabetes130 20% r0 cached
+[218/405] logreg    diabetes130 20% r1 cached
+[219/405] logreg    diabetes130 20% r2 cached
+[220/405] logreg    diabetes130 50% r0 cached
+[221/405] logreg    diabetes130 50% r1 cached
+[222/405] logreg    diabetes130 50% r2 cached
+[223/405] logreg    diabetes130 80% r0 cached
+[224/405] logreg    diabetes130 80% r1 cached
+[225/405] logreg    diabetes130 80% r2 cached
+[226/405] mlp       cdc         20% r0 cached
+[227/405] mlp       cdc         20% r1 cached
+[228/405] mlp       cdc         20% r2 cached
+[229/405] mlp       cdc         50% r0 cached
+[230/405] mlp       cdc         50% r1 cached
+[231/405] mlp       cdc         50% r2 cached
+[232/405] mlp       cdc         80% r0 cached
+[233/405] mlp       cdc         80% r1 cached
+[234/405] mlp       cdc         80% r2 cached
+[235/405] mlp       mi          20% r0 cached
+[236/405] mlp       mi          20% r1 cached
+[237/405] mlp       mi          20% r2 cached
+[238/405] mlp       mi          50% r0 cached
+[239/405] mlp       mi          50% r1 cached
+[240/405] mlp       mi          50% r2 cached
+[241/405] mlp       mi          80% r0 cached
+[242/405] mlp       mi          80% r1 cached
+[243/405] mlp       mi          80% r2 cached
+[244/405] mlp       support2    20% r0 cached
+[245/405] mlp       support2    20% r1 cached
+[246/405] mlp       support2    20% r2 cached
+[247/405] mlp       support2    50% r0 cached
+[248/405] mlp       support2    50% r1 cached
+[249/405] mlp       support2    50% r2 cached
+[250/405] mlp       support2    80% r0 cached
+[251/405] mlp       support2    80% r1 cached
+[252/405] mlp       support2    80% r2 cached
+[253/405] mlp       sepsis      20% r0 cached
+[254/405] mlp       sepsis      20% r1 cached
+[255/405] mlp       sepsis      20% r2 cached
+[256/405] mlp       sepsis      50% r0 cached
+[257/405] mlp       sepsis      50% r1 cached
+[258/405] mlp       sepsis      50% r2 cached
+[259/405] mlp       sepsis      80% r0 cached
+[260/405] mlp       sepsis      80% r1 cached
+[261/405] mlp       sepsis      80% r2 cached
+[262/405] mlp       diabetes130 20% r0 cached
+[263/405] mlp       diabetes130 20% r1 cached
+[264/405] mlp       diabetes130 20% r2 cached
+[265/405] mlp       diabetes130 50% r0 cached
+[266/405] mlp       diabetes130 50% r1 cached
+[267/405] mlp       diabetes130 50% r2 cached
+[268/405] mlp       diabetes130 80% r0 cached
+[269/405] mlp       diabetes130 80% r1 cached
+[270/405] mlp       diabetes130 80% r2 271s train 0.8877 val 0.8874 test 0.8875
+[271/405] lightgbm  cdc         20% r0 15s train 0.8760 val 0.8668 test 0.8626
+[272/405] lightgbm  cdc         20% r1 12s train 0.8718 val 0.8635 test 0.8646
+[273/405] lightgbm  cdc         20% r2 12s train 0.8638 val 0.8633 test 0.8627
+[274/405] lightgbm  cdc         50% r0 24s train 0.8673 val 0.8638 test 0.8643
+[275/405] lightgbm  cdc         50% r1 24s train 0.8647 val 0.8621 test 0.8655
+[276/405] lightgbm  cdc         50% r2 24s train 0.8670 val 0.8638 test 0.8638
+[277/405] lightgbm  cdc         80% r0 34s train 0.8654 val 0.8646 test 0.8625
+[278/405] lightgbm  cdc         80% r1 35s train 0.8754 val 0.8654 test 0.8615
+[279/405] lightgbm  cdc         80% r2 35s train 0.8691 val 0.8651 test 0.8632
+[280/405] lightgbm  mi          20% r0 cached
+[281/405] lightgbm  mi          20% r1 2s train 0.9235 val 0.8471 test 0.8529
+[282/405] lightgbm  mi          20% r2 2s train 1.0000 val 0.8647 test 0.8559
+[283/405] lightgbm  mi          50% r0 5s train 1.0000 val 0.8847 test 0.8753
+[284/405] lightgbm  mi          50% r1 4s train 0.9412 val 0.8647 test 0.8847
+[285/405] lightgbm  mi          50% r2 4s train 0.9741 val 0.8882 test 0.8706
+[286/405] lightgbm  mi          80% r0 8s train 1.0000 val 0.8882 test 0.8647
+[287/405] lightgbm  mi          80% r1 8s train 1.0000 val 0.8838 test 0.8912
+[288/405] lightgbm  mi          80% r2 7s train 0.9816 val 0.8860 test 0.8765
+[289/405] lightgbm  support2    20% r0 13s train 0.8600 val 0.8072 test 0.8214
+[290/405] lightgbm  support2    20% r1 13s train 0.9506 val 0.8309 test 0.8112
+[291/405] lightgbm  support2    20% r2 13s train 0.9149 val 0.8292 test 0.8145
+[292/405] lightgbm  support2    50% r0 cached
+[293/405] lightgbm  support2    50% r1 22s train 0.8537 val 0.8238 test 0.8188
+[294/405] lightgbm  support2    50% r2 22s train 0.8601 val 0.8229 test 0.8223
+[295/405] lightgbm  support2    80% r0 31s train 0.8537 val 0.8217 test 0.8336
+[296/405] lightgbm  support2    80% r1 31s train 0.9062 val 0.8263 test 0.8116
+[297/405] lightgbm  support2    80% r2 31s train 0.8484 val 0.8214 test 0.8331
+[298/405] lightgbm  sepsis      20% r0 10s train 0.9265 val 0.9265 test 0.9264
+[299/405] lightgbm  sepsis      20% r1 10s train 0.9265 val 0.9265 test 0.9264
+[300/405] lightgbm  sepsis      20% r2 11s train 0.9265 val 0.9265 test 0.9264
+[301/405] lightgbm  sepsis      50% r0 22s train 0.9264 val 0.9264 test 0.9265
+[302/405] lightgbm  sepsis      50% r1 22s train 0.9264 val 0.9264 test 0.9265
+[303/405] lightgbm  sepsis      50% r2 22s train 0.9264 val 0.9264 test 0.9265
+[304/405] lightgbm  sepsis      80% r0 33s train 0.9264 val 0.9264 test 0.9265
+[305/405] lightgbm  sepsis      80% r1 34s train 0.9264 val 0.9264 test 0.9265
+[306/405] lightgbm  sepsis      80% r2 34s train 0.9264 val 0.9264 test 0.9265
+[307/405] lightgbm  diabetes130 20% r0 19s train 0.8870 val 0.8870 test 0.8872
+[308/405] lightgbm  diabetes130 20% r1 19s train 0.8917 val 0.8870 test 0.8869
+[309/405] lightgbm  diabetes130 20% r2 19s train 0.8945 val 0.8872 test 0.8860
+[310/405] lightgbm  diabetes130 50% r0 35s train 0.8876 val 0.8876 test 0.8870
+[311/405] lightgbm  diabetes130 50% r1 35s train 0.8872 val 0.8872 test 0.8871
+[312/405] lightgbm  diabetes130 50% r2 36s train 0.8921 val 0.8877 test 0.8869
+[313/405] lightgbm  diabetes130 80% r0 cached
+[314/405] lightgbm  diabetes130 80% r1 49s train 0.8888 val 0.8875 test 0.8870
+[315/405] lightgbm  diabetes130 80% r2 49s train 0.8883 val 0.8872 test 0.8875
+[316/405] tabicl    cdc         20% r0 31s train 0.8740 val 0.8638 test 0.8634
+[317/405] tabicl    cdc         20% r1 31s train 0.8775 val 0.8562 test 0.8638
+[318/405] tabicl    cdc         20% r2 31s train 0.8680 val 0.8688 test 0.8642
+[319/405] tabicl    cdc         50% r0 62s train 0.8710 val 0.8610 test 0.8655
+[320/405] tabicl    cdc         50% r1 62s train 0.8695 val 0.8640 test 0.8664
+[321/405] tabicl    cdc         50% r2 62s train 0.8715 val 0.8665 test 0.8654
+[W1128 05:31:02.702751041 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1516240896 bytes (free: 1070858240, total: 11707809792).
+[W1128 05:31:08.026883924 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1516240896 bytes (free: 1165230080, total: 11707809792).
+[W1128 05:31:16.213511998 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1476395008 bytes (free: 1408499712, total: 11707809792).
+[W1128 05:31:24.053084775 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 437518336, total: 11707809792).
+[W1128 05:31:33.981446200 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:31:42.889222598 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:31:51.838597612 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:32:00.765599685 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[322/405] tabicl    cdc         80% r0 69s train 0.8685 val 0.8580 test 0.8650
+[W1128 05:32:11.177321969 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1516240896 bytes (free: 1068761088, total: 11707809792).
+[W1128 05:32:17.492508375 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1516240896 bytes (free: 1163132928, total: 11707809792).
+[W1128 05:32:24.661441756 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1476395008 bytes (free: 1408499712, total: 11707809792).
+[W1128 05:32:33.481270805 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 437518336, total: 11707809792).
+[W1128 05:32:42.437647948 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:32:51.399324369 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:33:00.373990985 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:33:09.315243929 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[323/405] tabicl    cdc         80% r1 68s train 0.8725 val 0.8640 test 0.8630
+[W1128 05:33:19.731563901 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1516240896 bytes (free: 1068761088, total: 11707809792).
+[W1128 05:33:25.053183990 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1516240896 bytes (free: 1163132928, total: 11707809792).
+[W1128 05:33:33.269888304 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1476395008 bytes (free: 1408499712, total: 11707809792).
+[W1128 05:33:42.145473695 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 437518336, total: 11707809792).
+[W1128 05:33:50.107503033 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:33:59.073083044 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:34:08.017504130 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[W1128 05:34:17.947321503 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1696595968 bytes (free: 481558528, total: 11707809792).
+[324/405] tabicl    cdc         80% r2 69s train 0.8655 val 0.8655 test 0.8658
+[325/405] tabicl    mi          20% r0 cached
+[326/405] tabicl    mi          20% r1 6s train 1.0000 val 0.8824 test 0.8831
+[327/405] tabicl    mi          20% r2 6s train 0.9912 val 0.8529 test 0.8926
+[328/405] tabicl    mi          50% r0 9s train 0.9988 val 0.9000 test 0.8976
+[329/405] tabicl    mi          50% r1 9s train 0.9988 val 0.8706 test 0.9071
+[330/405] tabicl    mi          50% r2 9s train 0.9976 val 0.8882 test 0.8965
+[331/405] tabicl    mi          80% r0 11s train 0.9875 val 0.8860 test 0.9059
+[332/405] tabicl    mi          80% r1 12s train 0.9985 val 0.9044 test 0.9147
+[333/405] tabicl    mi          80% r2 11s train 0.9956 val 0.8934 test 0.9059
+[334/405] tabicl    support2    20% r0 13s train 0.8644 val 0.8082 test 0.8215
+[335/405] tabicl    support2    20% r1 13s train 0.9127 val 0.8055 test 0.8151
+[336/405] tabicl    support2    20% r2 13s train 0.9423 val 0.8301 test 0.8173
+[337/405] tabicl    support2    50% r0 cached
+[338/405] tabicl    support2    50% r1 21s train 0.8995 val 0.8310 test 0.8164
+[339/405] tabicl    support2    50% r2 21s train 0.9425 val 0.8266 test 0.8232
+[340/405] tabicl    support2    80% r0 21s train 0.9490 val 0.8229 test 0.8347
+[341/405] tabicl    support2    80% r1 21s train 0.9140 val 0.8305 test 0.8111
+[342/405] tabicl    support2    80% r2 21s train 0.9440 val 0.8126 test 0.8364
+[343/405] tabicl    sepsis      20% r0 22s train 0.9265 val 0.9275 test 0.9264
+[344/405] tabicl    sepsis      20% r1 22s train 0.9265 val 0.9275 test 0.9264
+[345/405] tabicl    sepsis      20% r2 22s train 0.9265 val 0.9275 test 0.9264
+[346/405] tabicl    sepsis      50% r0 48s train 0.9265 val 0.9265 test 0.9265
+[347/405] tabicl    sepsis      50% r1 48s train 0.9265 val 0.9265 test 0.9265
+[348/405] tabicl    sepsis      50% r2 48s train 0.9265 val 0.9265 test 0.9265
+[349/405] tabicl    sepsis      80% r0 54s train 0.9265 val 0.9265 test 0.9265
+[350/405] tabicl    sepsis      80% r1 54s train 0.9265 val 0.9265 test 0.9265
+[351/405] tabicl    sepsis      80% r2 55s train 0.9265 val 0.9265 test 0.9265
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[352/405] tabicl    diabetes130 20% r0 46s train 0.8990 val 0.8865 test 0.8872
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[353/405] tabicl    diabetes130 20% r1 46s train 0.8960 val 0.8875 test 0.8874
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[354/405] tabicl    diabetes130 20% r2 46s train 0.8980 val 0.8865 test 0.8872
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:46:37.264213501 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 1685323776, total: 11707809792).
+[W1128 05:46:41.645337972 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 1660157952, total: 11707809792).
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:46:47.906557303 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1774190592 bytes (free: 185860096, total: 11707809792).
+[W1128 05:46:48.402683829 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1774190592 bytes (free: 1549008896, total: 11707809792).
+[W1128 05:46:53.493384303 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:46:58.115264817 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:04.731635767 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:10.412106741 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:15.055113204 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:21.726926375 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:27.357747184 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:32.066474621 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:38.721778981 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:44.370402566 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1728053248 bytes (free: 768868352, total: 11707809792).
+[W1128 05:47:49.165417263 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1728053248 bytes (free: 726925312, total: 11707809792).
+[W1128 05:47:53.061418540 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[W1128 05:47:59.669386836 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 456392704, total: 11707809792).
+[355/405] tabicl    diabetes130 50% r0 92s train 0.8900 val 0.8870 test 0.8871
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:48:09.676403822 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1765801984 bytes (free: 1450442752, total: 11707809792).
+[W1128 05:48:14.174443326 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1765801984 bytes (free: 1425276928, total: 11707809792).
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:48:20.501704220 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1774190592 bytes (free: 160694272, total: 11707809792).
+[W1128 05:48:20.018367618 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1774190592 bytes (free: 1523843072, total: 11707809792).
+[W1128 05:48:26.145907121 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:48:31.862089118 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:48:37.487692317 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:48:43.217272253 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:48:48.884563895 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:48:54.614138938 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:49:00.254328485 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:49:05.953677659 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:49:11.603150051 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:49:17.344163170 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1769996288 bytes (free: 515112960, total: 11707809792).
+[W1128 05:49:22.254810461 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1769996288 bytes (free: 473169920, total: 11707809792).
+[W1128 05:49:27.175126493 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:49:32.831219806 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[356/405] tabicl    diabetes130 50% r1 93s train 0.9165 val 0.8870 test 0.8871
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:49:42.794135911 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 1685323776, total: 11707809792).
+[W1128 05:49:47.192564985 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 1660157952, total: 11707809792).
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:49:53.556697825 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1774190592 bytes (free: 160694272, total: 11707809792).
+[W1128 05:49:53.065563654 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1774190592 bytes (free: 1523843072, total: 11707809792).
+[W1128 05:49:59.247124684 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:04.987916248 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:10.688769077 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:16.425834364 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:21.113012004 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:27.831697704 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:33.496419383 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:39.225852216 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:44.884895530 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:50:50.640050725 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1769996288 bytes (free: 515112960, total: 11707809792).
+[W1128 05:50:55.552522086 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1769996288 bytes (free: 473169920, total: 11707809792).
+[W1128 05:51:00.502254040 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[W1128 05:51:06.184469748 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1723858944 bytes (free: 431226880, total: 11707809792).
+[357/405] tabicl    diabetes130 50% r2 93s train 0.8905 val 0.8870 test 0.8871
+[358/405] tabicl    diabetes130 80% r0 cached
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:51:17.542329122 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1551106048, total: 11707809792).
+[W1128 05:51:17.088807516 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1200881664, total: 11707809792).
+[W1128 05:51:17.088955250 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1200881664, total: 11707809792).
+[W1128 05:51:26.221758636 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1498677248, total: 11707809792).
+[W1128 05:51:26.736975654 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1209270272, total: 11707809792).
+[W1128 05:51:26.737126588 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1209270272, total: 11707809792).
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:51:37.260148016 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1421082624, total: 11707809792).
+[W1128 05:51:37.767175569 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1167327232, total: 11707809792).
+[W1128 05:51:47.852401767 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:51:48.350919206 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:51:58.545827795 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:51:58.047905821 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:52:08.138629563 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:52:09.636782875 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:52:20.275142289 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1709178880 bytes (free: 1010040832, total: 11707809792).
+[W1128 05:52:29.827009000 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1709178880 bytes (free: 1010040832, total: 11707809792).
+[W1128 05:52:38.043405549 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:52:39.544414488 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:52:49.674048028 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:52:50.180910947 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[359/405] tabicl    diabetes130 80% r1 108s train 0.8900 val 0.8875 test 0.8872
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:53:05.932195169 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1551106048, total: 11707809792).
+[W1128 05:53:06.476794174 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1200881664, total: 11707809792).
+[W1128 05:53:06.476949923 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1200881664, total: 11707809792).
+[W1128 05:53:14.641494149 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1498677248, total: 11707809792).
+[W1128 05:53:15.151597633 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1209270272, total: 11707809792).
+[W1128 05:53:15.151766964 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1761607680 bytes (free: 1209270272, total: 11707809792).
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/tabicl/_sklearn/preprocessing.py:138: UserWarning: The following categorical columns have a cardinality above 40: ['medical_specialty', 'diag_1', 'diag_2', 'diag_3']. High-cardinality columns might benefit from a better encoding than ordinal encoding, e.g. Skrub's TableVectorizer for strings.
+  warnings.warn(
+[W1128 05:53:25.774960637 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1421082624, total: 11707809792).
+[W1128 05:53:26.273016285 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1167327232, total: 11707809792).
+[W1128 05:53:36.388374332 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:53:36.888180406 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:53:46.082472756 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:53:47.580735751 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:53:57.693662563 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:53:58.196889476 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:54:08.848867005 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1709178880 bytes (free: 1010040832, total: 11707809792).
+[W1128 05:54:18.408487455 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1709178880 bytes (free: 1010040832, total: 11707809792).
+[W1128 05:54:27.613153339 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:54:27.121275040 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[W1128 05:54:38.222454015 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1395916800, total: 11707809792).
+[W1128 05:54:38.728334105 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1700790272 bytes (free: 1142161408, total: 11707809792).
+[360/405] tabicl    diabetes130 80% r2 108s train 0.8885 val 0.8870 test 0.8875
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 6 leaked semlock objects to clean up at shutdown: {'/loky-433-lw00laoz': 1, '/loky-433-93mblv7c': 1, '/loky-433-v_3ab7ch': 1, '/loky-433-b1689g0c': 1, '/loky-433-iixf3ip0': 1, '/loky-433-nw1j0wmc': 1}
+  warnings.warn(
+/home/z5ali/tabular-benchmark/.venv/lib/python3.11/site-packages/joblib/externals/loky/backend/resource_tracker.py:444: UserWarning: resource_tracker: There appear to be 210 leaked folder objects to clean up at shutdown: {'/dev/shm/joblib_memmapping_folder_433_22d0ac3adad847e994ce0bc923a8b030_570e5ca5ae184fd79e0466fb86e71248': 1, '/dev/shm/joblib_memmapping_folder_433_431e9379d4fd4d5d9c048c6cc1b762ec_f18bc56fa6ab4631b194fe00d09c5ca3': 1, '/dev/shm/joblib_memmapping_folder_433_b10ae7bb6abe4a368c530ec5c8736cc9_4d72bb81713242fa91a3495eecbe9844': 1, '/dev/shm/joblib_memmapping_folder_433_ff6a51b1cada44cab6ea5ee68a3a9259_9ba185b2c1954e88be5615e7288e3bcc': 1, '/dev/shm/joblib_memmapping_folder_433_3c026403c2ca44ffab3e697c9cf26f9a_7965468fa7864781b2d23187f88cb0c6': 1, '/dev/shm/joblib_memmapping_folder_433_7f6410b2a08f499590a0ad9c6b8641cd_1f4fd74b4c634dfabbd6b2f8aec6363d': 1, '/dev/shm/joblib_memmapping_folder_433_012c1651b1534d8dae01bb182345cdfc_2bda0ef6768240fe8fd8ffeceefc58cc': 1, '/dev/shm/joblib_memmapping_folder_433_1b746779b2324d78b11c4ccd46d24fca_d890ccc618b5425bada0291f31bbe12b': 1, '/dev/shm/joblib_memmapping_folder_433_d100e1e78d9f4ba7be0164b2d41de60a_0f5ea028ee414239959ea2cb7105e294': 1, '/dev/shm/joblib_memmapping_folder_433_53befb8ca8f840d6a24aa7582ee7687f_c22b718a392941ee94f4493910c23d4e': 1, '/dev/shm/joblib_memmapping_folder_433_fa632b75d5b54b8b82b67a1e5ba6fa56_eb3a91f450bc4ffe989de648cbf4ebbb': 1, '/dev/shm/joblib_memmapping_folder_433_1f7125fe31ad4e849730f442c991881d_c1aa9113a8994545a5a8e5584a9ec0a1': 1, '/dev/shm/joblib_memmapping_folder_433_cb53a1457d324ccab87b53aa79b14f3a_1094b8c014db477d936155b4b9aec139': 1, '/dev/shm/joblib_memmapping_folder_433_28536da65d77428998ba23cde6cbf974_a50a9a5edd8a4eb8a6723fdf0cb09b88': 1, '/dev/shm/joblib_memmapping_folder_433_1aa74ac8f8b24a5082871d2db751ec56_1bf3eadd755d40c793b29cdf562669de': 1, '/dev/shm/joblib_memmapping_folder_433_febb74524ab64e3eb07b04078513f053_04757c415c9a45dcadceeae6571ccbbd': 1, '/dev/shm/joblib_memmapping_folder_433_8ca83c49ce4049f1a7f2d1b928f5e766_e30d7de8cb444c86a4d40ad6112baeac': 1, '/dev/shm/joblib_memmapping_folder_433_55eae1dfc82a4a84a3cde7a9f6a1cfe6_dcb644e2ee9543e391edabc39dc82791': 1, '/dev/shm/joblib_memmapping_folder_433_885107c44576426cb66035335ffe0701_b4863d8f949145c5944116e9c47ead0b': 1, '/dev/shm/joblib_memmapping_folder_433_db7099d7976e447d916253ac0ab5290f_5394fb1681eb464c88dbb744fa4a879b': 1, '/dev/shm/joblib_memmapping_folder_433_eab0ffa74ffb4103b3fceb5a8dab27aa_b5deda28b5854aa28d61690b4984725d': 1, '/dev/shm/joblib_memmapping_folder_433_29cc442adc694a159bfdcb422f15585e_46c44370add04784b507ae59ba95d3b8': 1, '/dev/shm/joblib_memmapping_folder_433_230eb30479c34ffab7676dca2a92380d_55a4f428c4fb442ab25f6785fb3fd785': 1, '/dev/shm/joblib_memmapping_folder_433_f0ede73da27c4be6af4ddada8d7c4b0e_f3ff733054904e60b9d10f2d60c3b30d': 1, '/dev/shm/joblib_memmapping_folder_433_a0f1377a0e1a49a2acdf0d436d626012_73158be08fd14c30b7c026700952bad9': 1, '/dev/shm/joblib_memmapping_folder_433_5a682265e81040879730c1151fed357f_f019876a5d8f4488b173c50d5adb5e52': 1, '/dev/shm/joblib_memmapping_folder_433_6d7b9e008dfa4756bb4b0d2dc30427d1_5b4f8a24a158419b9079b31ef4d5106b': 1, '/dev/shm/joblib_memmapping_folder_433_75398b2414354d6e884aae1f0c7d7bf1_f8041962e83c4843aabc173ab027082d': 1, '/dev/shm/joblib_memmapping_folder_433_c4b30923457b4c9882f436eb90c24c11_d21e4df9e4304bfe8ac5d4d3659d48a3': 1, '/dev/shm/joblib_memmapping_folder_433_fe597a082a4f4d6b8b78ce6887df1905_d64ed72433854287bf2d2f15b881e663': 1, '/dev/shm/joblib_memmapping_folder_433_959b66d9b61d41f9be06b3e5230e9a79_5b740bde7279407d8bcbe000b58a2de2': 1, '/dev/shm/joblib_memmapping_folder_433_266c9553cc9c42c29be5f26c0cd9397f_51303c66a56a4496aed1e03b30df7ca5': 1, '/dev/shm/joblib_memmapping_folder_433_4cd9bee9fd374416951bd204a5d7842f_a31d0ee0d6684d3c8f25b69d73b16343': 1, '/dev/shm/joblib_memmapping_folder_433_db59b82d37574930b6ad2854b43b8f6b_53515612321845a292a7685313d2513c': 1, '/dev/shm/joblib_memmapping_folder_433_b391a0e319384880a2af1892da28f349_283c7642c1534524b99d7fb3f677b2c2': 1, '/dev/shm/joblib_memmapping_folder_433_12ed4422cf914f8eb637f9fec7c99782_1abbe588a1b94c06868785dd44a7846e': 1, '/dev/shm/joblib_memmapping_folder_433_9d9f3aaeea4a43f0bd32bf5c204b4440_4b79cc17fe7046ebacb3fd590ab05f57': 1, '/dev/shm/joblib_memmapping_folder_433_74369efd67004146aeff8edb1202b16c_acc24f42b3f043759f910d2b0079fef3': 1, '/dev/shm/joblib_memmapping_folder_433_9dc1bb9d29394bd98dbb05f4e5327c99_7c9957319358409dbfa1a8320e9bc67e': 1, '/dev/shm/joblib_memmapping_folder_433_de0629177f9743cd91d0712a6fe98fdc_4df844768bc64ddba6d5af7420836d5b': 1, '/dev/shm/joblib_memmapping_folder_433_6b8cc137880240a0bc70a73d98899510_0a82419fbeb0413d9c1ce03736a945b6': 1, '/dev/shm/joblib_memmapping_folder_433_f7ef6015103d46d7aa59c2dea3e18270_7b229202ed5045a6a052e294313f0e9c': 1, '/dev/shm/joblib_memmapping_folder_433_71c9f9dc52ae42afa3a5a06c867d4aa4_11cc17ce61ec40fe805548b066057b46': 1, '/dev/shm/joblib_memmapping_folder_433_5c7efbd525e2465ab2cd9b033acbca56_d8c1a7d7746444d59abc839ad5a4eb46': 1, '/dev/shm/joblib_memmapping_folder_433_e4bdac1d400a4e86b9c38e46ca0f26c6_83e5746780344b1498afcdaf48310f29': 1, '/dev/shm/joblib_memmapping_folder_433_371557f71a2c483085d9b2e477f2455b_5408f7c6a32c4ff48ab55c42cd9f2e3b': 1, '/dev/shm/joblib_memmapping_folder_433_90890e9d37a54fcbb6341d2dfc3af370_2e63d02000c442c5a981b81183cb9ae8': 1, '/dev/shm/joblib_memmapping_folder_433_a46f0f59e8d94745b853de8d5c04e868_7bf4dd6cab1c48589d1aa7fb1eac0f05': 1, '/dev/shm/joblib_memmapping_folder_433_ba3092f236b34ce2bceddc18221abdad_9bd0821ce07e43e39470563a748267f3': 1, '/dev/shm/joblib_memmapping_folder_433_406110a3eb2d4b3f9daff3d83ca5af3b_275bd96b2d1d4cf4ad6f8e84db95ae2c': 1, '/dev/shm/joblib_memmapping_folder_433_af33175227684344a45d76edb6688ec4_3e0e4e4d7b1d4adf9993273284f1e379': 1, '/dev/shm/joblib_memmapping_folder_433_ac715a34f4e1400896f7f10e69ca03fb_dd45d8c5ce004ebfb75d7b8736846f50': 1, '/dev/shm/joblib_memmapping_folder_433_1819f59c08b944f4a055f00c5ed5a97e_55d95e5c70f64907a2789958abfd5fd1': 1, '/dev/shm/joblib_memmapping_folder_433_d67f50ee3a30462ea530af63b3a4483a_2bbbda3e51b04bf2a0e53b6ea38256d2': 1, '/dev/shm/joblib_memmapping_folder_433_200c1c2cce414024bbf42a88ffca117f_09217502d9d0492995681a94a29901d6': 1, '/dev/shm/joblib_memmapping_folder_433_5e2dfaf320614998bb8c97bea1544e7b_55f8af6d692247929874355bc0f3e083': 1, '/dev/shm/joblib_memmapping_folder_433_91c6038106154a71b90b31fbdf449b1d_0801cc4378834b8bb1a894569a8f799e': 1, '/dev/shm/joblib_memmapping_folder_433_c3842164634d4586b4938adb466ead34_46a35689c8ed46e7aff249e3e7590979': 1, '/dev/shm/joblib_memmapping_folder_433_7cf39066ffed40b4a0665fda1b9e3adc_7d5e21a061c146838daf7347bf3f9c9e': 1, '/dev/shm/joblib_memmapping_folder_433_8c68a3617c574bf992c955193efd69d7_c185caa4254b44febdefe4f34aec4c7b': 1, '/dev/shm/joblib_memmapping_folder_433_c82482ece27241b2bcc7d6b1c502a88e_d9aa833daace46a0a5a4c5e13f07e3f4': 1, '/dev/shm/joblib_memmapping_folder_433_932c4923fa78421293dcdc4fdf6a1919_95cae350af4a4b7cbb870faa7b4c7be7': 1, '/dev/shm/joblib_memmapping_folder_433_ec20a2779fc543ec964e51829238abca_d2abb84246224bbaabe28fa30a4b52cd': 1, '/dev/shm/joblib_memmapping_folder_433_71d523f07b2f416ea752fdde7fea1774_2e82cbff11c14c259ecaf9ce26a6d186': 1, '/dev/shm/joblib_memmapping_folder_433_bc7bcdc167d4429dbd13a58f3c7a9281_4ce016007f8f4769a62b09c78349f221': 1, '/dev/shm/joblib_memmapping_folder_433_5c7ac1bb18bf4f919a59f1c51d1e0855_2a4e78fc7d8d439888254aa71f9395d8': 1, '/dev/shm/joblib_memmapping_folder_433_89faa9fa809648a9bcb66abb9a56251d_c962e98298034e2b898dccd3fe266352': 1, '/dev/shm/joblib_memmapping_folder_433_ab9d78a0d7994a7f9c3c6df83cf3ab34_5236a920135f4815839ee7b661e45f15': 1, '/dev/shm/joblib_memmapping_folder_433_b3e5883397384d09abe5b14a7f6c800a_d21a5b1ff22c425998d4303be4559e65': 1, '/dev/shm/joblib_memmapping_folder_433_2fc77498c9b345198ab91e8ef5dd45cb_28484d1f68d44613b057f618867f0f77': 1, '/dev/shm/joblib_memmapping_folder_433_33930eb6f4684f9d885f98db5c45b9df_9df623bbb47f48ee84f68f987dbef579': 1, '/dev/shm/joblib_memmapping_folder_433_d49c06d4eb1f498c8b767ea3e755b9d4_6bede5f2de6a4cd3b5424b3a0eea6d13': 1, '/dev/shm/joblib_memmapping_folder_433_248525295357498ba53ac33251b3b780_f25d120de527468288968521227ead1c': 1, '/dev/shm/joblib_memmapping_folder_433_fd5096928439458c96d633f5a3479d56_5b4289285ab04b5285564a899e98cb41': 1, '/dev/shm/joblib_memmapping_folder_433_24ea0f0eaca8415789562eaa9cf7bdf8_b3b343ef7a4f4a0a8c3c6c642e3c4c51': 1, '/dev/shm/joblib_memmapping_folder_433_713ffd0c60d54226bfcd41ed3ff7ca95_24efd35b3b234a93b98d05f3f1105ff7': 1, '/dev/shm/joblib_memmapping_folder_433_2eb900a47fa24a2bb349aa503df95ab5_c9b9b395408f4ca8a017358edcdc402b': 1, '/dev/shm/joblib_memmapping_folder_433_e66ca1ab555b400093a57d1c970602e7_2e843c71ff854d38b6ae4b89cae98188': 1, '/dev/shm/joblib_memmapping_folder_433_ed2220202b404e699a7452c54b5eb49d_0678440bc32a46e8b86432f567a2b402': 1, '/dev/shm/joblib_memmapping_folder_433_ba7e2efce8284a40a6fff1a1471cbdff_51a8782021ff4405ab0c6f29d3a99fa3': 1, '/dev/shm/joblib_memmapping_folder_433_d36b0fb804224521b901b4356ad6ffc1_42ae30bcda2442f68aba7246195cfb8c': 1, '/dev/shm/joblib_memmapping_folder_433_eedee0eca6d64b02a4f3f9bb9b78f8e7_519da1513344445699b3c75ca7a3b22d': 1, '/dev/shm/joblib_memmapping_folder_433_d688565fe1d6499dba8ce6bdd308eb5e_a936c14b1bdc41158cb9eea9582ec3e9': 1, '/dev/shm/joblib_memmapping_folder_433_c0bcf7f91ba149d085e3c1fe43c8ef84_7fec62703e0949aaadb7713cf004ec42': 1, '/dev/shm/joblib_memmapping_folder_433_975a19acdd344bec8ba467f7855ed09c_4aca121bde6c41319ae23af9bccd39fd': 1, '/dev/shm/joblib_memmapping_folder_433_ef92da118c0042899fc2b64059d89f63_4b1d2c9823a841b88ad567a1472800b9': 1, '/dev/shm/joblib_memmapping_folder_433_5c7aaf4c27db466086969f5ce11ec366_380a1b2461dc492f85da6272b141dc8a': 1, '/dev/shm/joblib_memmapping_folder_433_e897ed15331e4b08b8bb8671c17e317f_5ab8d4862fd44fbbabc9c3c9363ba36c': 1, '/dev/shm/joblib_memmapping_folder_433_565a6dba4d06472d8920967a40d0a983_2c4b4f6e67cd489db9acb9e115960d71': 1, '/dev/shm/joblib_memmapping_folder_433_be5338b7073442bf81f3021b2546042e_bc19e30e45f84485a84804e9ff31fdaa': 1, '/dev/shm/joblib_memmapping_folder_433_09eb79a7cd374579895e4df32eaad57e_ba4b79a9e1e948f8899fdd92bf706c0e': 1, '/dev/shm/joblib_memmapping_folder_433_742d6b191c724d03be6ad6363d41b6e0_5fed48f0caa94df4adf4dd34bb2f9895': 1, '/dev/shm/joblib_memmapping_folder_433_6d6068bbeab547dd9968359aa776bc34_8729980f2be64e369953060cf9efd11f': 1, '/dev/shm/joblib_memmapping_folder_433_2218ef30169243839794ad43df454e40_7261dd929c494c67a467e6435a02b572': 1, '/dev/shm/joblib_memmapping_folder_433_79f30df96d6c4b68b008bccc9226c484_dc6ce98510314f2e92fbee14caec8aa0': 1, '/dev/shm/joblib_memmapping_folder_433_8d4a49112dda4946a398ee0d7fa02b57_b03e289a02594710a1d70713b22c22a9': 1, '/dev/shm/joblib_memmapping_folder_433_f24fd67b1c3c42b4b2e81cda1d6cb47e_a1e69060bd194439a8378049a96ff78b': 1, '/dev/shm/joblib_memmapping_folder_433_6ce55bb4563848a6810137d3aaa24ca9_78e70e1389dc4503ad475ed3938e91ad': 1, '/dev/shm/joblib_memmapping_folder_433_69009bb31ae243948d85739668f2a639_a48fba0694524132b0169e8eb7a7ece2': 1, '/dev/shm/joblib_memmapping_folder_433_d7b05b5976b141c0ad1f269a1554c84d_609205f29d944bb9a6e50459fb339cf2': 1, '/dev/shm/joblib_memmapping_folder_433_803273b71d514c699aacb8b685274227_2e79914291c9420584ed600d099f4517': 1, '/dev/shm/joblib_memmapping_folder_433_2648394acb9c45f7a8d695b8cf6e9ab2_6ac2f896fb234be6b8eeb12cbebc0ef8': 1, '/dev/shm/joblib_memmapping_folder_433_0f81ccd3533d4c7dbab6419496d1d5e3_bf21d7a5588146e2a55be8158bb295a4': 1, '/dev/shm/joblib_memmapping_folder_433_53dd85da9ede496eaaf9c193ae2d3846_54ad7dd869fb4792b536fa75b82e6acb': 1, '/dev/shm/joblib_memmapping_folder_433_f7ce82a9b0154dcd83b57a8b837b1ac3_67d641c5b5424101a4f63c2417e940ee': 1, '/dev/shm/joblib_memmapping_folder_433_eaf9048ae6fd4c72a98cd3bc83a6c705_16e7f085b7fd497fa7ac4424e0e3163a': 1, '/dev/shm/joblib_memmapping_folder_433_b7e2e9614e264838be8fa9aca2f7edc7_6d34360897b0431fa3283a07348c942b': 1, '/dev/shm/joblib_memmapping_folder_433_7f5466ca0e994489af5ca3351fb1b1f7_e954117bdf3147059b9712d3a1facf94': 1, '/dev/shm/joblib_memmapping_folder_433_bdd2c5446ce744d7b08f50840443a9e3_ec9c3ab121b14a4abe7206fd24f78b0e': 1, '/dev/shm/joblib_memmapping_folder_433_eeb71cd549d74b3bad7b3dc7aa0b6ad9_bdcc9dbe89264120a8f2320d06077984': 1, '/dev/shm/joblib_memmapping_folder_433_c92e53d2e7214350a92af3d79d1f2009_fe96f947487648a39afce5b42e2ceb8e': 1, '/dev/shm/joblib_memmapping_folder_433_174bf00f64fe42248a12625521c3e376_a7d354257a6349e8b6c3c16b5e7bab10': 1, '/dev/shm/joblib_memmapping_folder_433_be6fd9b2de4742fe9a819ba70c047c95_ab8bc06a16a145ef9075650fafc40eff': 1, '/dev/shm/joblib_memmapping_folder_433_88510c431b9a4b58a92f4c6b43670351_02c699775cf847379d029c3b41508008': 1, '/dev/shm/joblib_memmapping_folder_433_ec61cc1cd5574803a20e2ae9e5e38105_c7a4aa0f9cc148b3842cf6f6fc43d72e': 1, '/dev/shm/joblib_memmapping_folder_433_63e63b73f25e4f4c94fd2b6a204dd161_2803a0aa3a2f42fb991e7a6879e758e6': 1, '/dev/shm/joblib_memmapping_folder_433_3afd6d067cf84acab2216dc69531bdeb_8a88997bb9e64e5ea683b12c8bb4c0ce': 1, '/dev/shm/joblib_memmapping_folder_433_43dd312930a544c4af1ea58581e369cb_16c33013689441be9f69c1cd747f499b': 1, '/dev/shm/joblib_memmapping_folder_433_1417925f4df04c7884637e897a2319e0_b01be68151714e7aa62aca38c374d17e': 1, '/dev/shm/joblib_memmapping_folder_433_b3d78fa767c648eb9af00947bfcb798e_66fe0dd8be12487499dc616271b70cb4': 1, '/dev/shm/joblib_memmapping_folder_433_783f58db5b7c49f8af71895ec3a953d4_b977ad04e856481f9ba3fc9ed204694a': 1, '/dev/shm/joblib_memmapping_folder_433_1cdddd75898e4f7189ed47407bd7d5e4_1e46b7c466494d9d96bc3a4fa04bbf32': 1, '/dev/shm/joblib_memmapping_folder_433_8d77833d9a41425daf0ae581223654de_4ecb6a46e39c4938926bc2fc0454134f': 1, '/dev/shm/joblib_memmapping_folder_433_5dd43ac5a2e2484a9c658906a88d331c_b4930fa4ded047b08998f00bdfa23a69': 1, '/dev/shm/joblib_memmapping_folder_433_f6b006b7f5aa4ed0b1fe6470631cccd0_f9d55dc306fe4bcdbd2ee58fd03376c7': 1, '/dev/shm/joblib_memmapping_folder_433_259f5c46d4b44e0ba9e930ec60e1a654_f96b13ce64de45ada0f25a4931653c1e': 1, '/dev/shm/joblib_memmapping_folder_433_8e9603800f74477a89cff503870a23bb_87976af85c5c4ab18645a34dace6fc21': 1, '/dev/shm/joblib_memmapping_folder_433_5be6f3155b5d4134a4b9fbbb63476d49_ec80fa408c3346df84d2d7cdd6d0c070': 1, '/dev/shm/joblib_memmapping_folder_433_17c08dd40b874b408beb9fd8b913cc6c_3b4caab8263b4429ac986710d9deee8b': 1, '/dev/shm/joblib_memmapping_folder_433_86522fc150574442882d6b5584a2fe0c_10d1f6a78c70461fb8d8a43acb1fef1f': 1, '/dev/shm/joblib_memmapping_folder_433_b3d1c26a6b0a453aae878a8989aa938d_d0255a2579f54a92918630157cba96b4': 1, '/dev/shm/joblib_memmapping_folder_433_f969d6fd89f04688ba314922dff6a2ce_f589a3fe1b83488b805ea8e888d22448': 1, '/dev/shm/joblib_memmapping_folder_433_2fb455525b3c4357a1c3837d31ae95f3_2369b0a13c844331bd5531f45426d4e8': 1, '/dev/shm/joblib_memmapping_folder_433_569acdb771724bdfae7c20a5634cae01_94eb781ea3c6445a8fbb33f93dca96be': 1, '/dev/shm/joblib_memmapping_folder_433_6ef29aabde6b415ea3e63610c51277aa_86ae7b0cbfc749d0917e9a74e5d1af75': 1, '/dev/shm/joblib_memmapping_folder_433_d3fee9527de5488098feeb3b599c2217_7bb0eabbe0db49489109418434b4ff61': 1, '/dev/shm/joblib_memmapping_folder_433_6322c466adc743e2b945bd490549f01a_7258bbb5dc934882abe3ecb47668de1f': 1, '/dev/shm/joblib_memmapping_folder_433_749ea542361d4ee1b2d1b8d8d40b8835_58a8e92fbb694e7e999c2d2677d89765': 1, '/dev/shm/joblib_memmapping_folder_433_ec37ab37fb77467b8b9a264255c92100_2bc8cf0eb4714deb8b7493bcec6d1d53': 1, '/dev/shm/joblib_memmapping_folder_433_8b427f8b9cc24181968ec5e89958e720_360c7e789b264961830eaf760dd62720': 1, '/dev/shm/joblib_memmapping_folder_433_d0bf47ffbd2f4a368d3f8db21bd318f5_3731c9051a934c3f8885f8161449a6e2': 1, '/dev/shm/joblib_memmapping_folder_433_d44aa8f9c49344e5b553dbab496555a6_5752d81b2a1846c89984bdd31c782d09': 1, '/dev/shm/joblib_memmapping_folder_433_d73a6670010c4499bef68aceda66de15_344e6fe9b4ef457691ba891b75c34e91': 1, '/dev/shm/joblib_memmapping_folder_433_2f4072e680c649c8889f2aeec7de8717_4eb562ad72194cc9bbc66e112840e963': 1, '/dev/shm/joblib_memmapping_folder_433_868ac0886dac4e178079b85145129d19_c0c1041ac8db43a28a41657b63c94477': 1, '/dev/shm/joblib_memmapping_folder_433_4293e3f4785142bc87584ebf52466abb_79b87c2b433f4805b10b726ed126582f': 1, '/dev/shm/joblib_memmapping_folder_433_495df428d1c148108a4eb5c0ee1224a2_6332e9821dd340129cfd8f9ff0369118': 1, '/dev/shm/joblib_memmapping_folder_433_9c24d87dbdb04549b6f41056d3024f0a_56834cecefad4aa29e434ee0988f2a4b': 1, '/dev/shm/joblib_memmapping_folder_433_27249c1644914d3caca4fce26885ad1e_181c797b4ac64cc89cf5116a585a2966': 1, '/dev/shm/joblib_memmapping_folder_433_c2e25160081b4219a74a596b60128d90_dba656854f2c4673bbdd7f2000e60402': 1, '/dev/shm/joblib_memmapping_folder_433_ca23ab0c4c5543ea9202c1ce7474cb2d_89a05e09f3854c1c9bef85bc42c44d54': 1, '/dev/shm/joblib_memmapping_folder_433_3f221d42826540caa5c660bc62929ffc_1d3ef37f21b744c0b0ac4ae378687120': 1, '/dev/shm/joblib_memmapping_folder_433_b4d5b507317e4c929150954b442b61c3_0452fd2996da4f63851a71c4e58d2f97': 1, '/dev/shm/joblib_memmapping_folder_433_03ea86e803d1462889314b0c2e63577b_5e5461bbfb984ef9b79ce22f04168933': 1, '/dev/shm/joblib_memmapping_folder_433_0b7da1696bfb49e091592c731a5c8334_41c1f292b787470a9137da55900fabe4': 1, '/dev/shm/joblib_memmapping_folder_433_7858f9b0552a46de8c43f322e3666fc9_ea63c2fccfa3402f99fda007dc568240': 1, '/dev/shm/joblib_memmapping_folder_433_5ce7cf9811a640a79d2974f4f81addaf_54373f6c608343d688e9fb73f06275bf': 1, '/dev/shm/joblib_memmapping_folder_433_b0456770223e478c8d1b621f9f11dc50_7b537f83d1e84a4db054b93b2de84fb8': 1, '/dev/shm/joblib_memmapping_folder_433_5f249c0718e8417ca95d8b983e12e4be_3a70c4c5c6b34325a6d6b7a0d8b8aa6d': 1, '/dev/shm/joblib_memmapping_folder_433_d8781ef3cf8047dd97457028abb7fca1_bb0000bc51a046498806dab2f82440f8': 1, '/dev/shm/joblib_memmapping_folder_433_978c6b72c7fb4fae93afa971291890c1_4e9856e8d72a4d999fc661a4810a6439': 1, '/dev/shm/joblib_memmapping_folder_433_05fcb8819ffb4bde8e2465314cff9d39_04bb4076c7b346a4adbd4d80b6349d33': 1, '/dev/shm/joblib_memmapping_folder_433_1c2c65464b714be9919b1ca57e20a3b4_993dfbad710c467c9349cc89cdbb9b69': 1, '/dev/shm/joblib_memmapping_folder_433_04dfd14a0ba44c7992d9bf3190a0e59e_6ee76c14842140668ca8a9be8f69af81': 1, '/dev/shm/joblib_memmapping_folder_433_c0a280e2c47d40dc9530148b0c109aca_e5197cc4e20d4a3e8fb91ea61a5bedf9': 1, '/dev/shm/joblib_memmapping_folder_433_838abab8ddc84c88b6b4d55a815c214d_77dbaafadb0347c68d8a65dbf48df9db': 1, '/dev/shm/joblib_memmapping_folder_433_0c40781dd8a747268ae33df1418cd296_636e3121fd264f259b99172e5b438c5a': 1, '/dev/shm/joblib_memmapping_folder_433_1afae2f5f18742069979789744809245_da2f594b6773424c936a23452104bfb9': 1, '/dev/shm/joblib_memmapping_folder_433_40c6d47835b3498eb37b3397b21ef50a_2352452332664ad189c75c0e588c5958': 1, '/dev/shm/joblib_memmapping_folder_433_10d3e7eae6de434bbd7cf3712ad8faa4_b85c42d69c1b411faa9fa69e9997b9a9': 1, '/dev/shm/joblib_memmapping_folder_433_82f8dd7a24c44a3581e82c996e980243_cb05485743e4412295c2f25d07167add': 1, '/dev/shm/joblib_memmapping_folder_433_35ee1ed315134a7fb3d902e15061538a_7a7e862b64164d14bac81e4f76ac4227': 1, '/dev/shm/joblib_memmapping_folder_433_471c94ad5c6844589123cd2e359bd6fa_cfb92725a1f74f6787913732d295f8c0': 1, '/dev/shm/joblib_memmapping_folder_433_75c9e20d85e0488093ebf522d72f7b4e_9125483acc234d368ccaa1cd1c3794eb': 1, '/dev/shm/joblib_memmapping_folder_433_1d44ca32792342dfaa8682d0570f5026_055ad57b7a72478c81f57a828a8ae8b5': 1, '/dev/shm/joblib_memmapping_folder_433_74a4c2bf6c144b32985ab9520370716c_fbe3c3f8abd54973b43e21e60d4f8b2d': 1, '/dev/shm/joblib_memmapping_folder_433_8d2ea1ed01a64174b1520c784e0083d8_f22947a8804944e4892b3def07579601': 1, '/dev/shm/joblib_memmapping_folder_433_644180ef149c460885dc10c3fa09ad5e_3b1b52c2658440b493f2a75228facd93': 1, '/dev/shm/joblib_memmapping_folder_433_687dadb531b44cd287378bd144619e2c_a0d9ec03449f4f1ea638314e8ed3b7c4': 1, '/dev/shm/joblib_memmapping_folder_433_cfd15a1184634c86a20ba76d24ab1046_03ae182fb4cd404f8d0e291a0dc3ddc9': 1, '/dev/shm/joblib_memmapping_folder_433_d5617d470e6e4f119d8d9aa27f70bf3d_7cfb7bf6977445699e798031fc686484': 1, '/dev/shm/joblib_memmapping_folder_433_5ae46e0a6d4f4ffeb34f7564058bc0da_5f89fec020cf4ca98a3ccd428f6648af': 1, '/dev/shm/joblib_memmapping_folder_433_81130d8332b4481282b676043623907b_d0057fd2d26d485da90ba201fc700fb5': 1, '/dev/shm/joblib_memmapping_folder_433_280f2ef6bad94bae91fddd9b2d1c7a5d_6f12622a8a2b479786c919b80a0d66d3': 1, '/dev/shm/joblib_memmapping_folder_433_5d5925d86ef448f398ee3ee43703d571_c03a7f99ff3e46fb862315ed2b581fcf': 1, '/dev/shm/joblib_memmapping_folder_433_9a45be12304d42bf9a1daf1f62b2b424_bec37d24a75a40b49969ba715043e3d8': 1, '/dev/shm/joblib_memmapping_folder_433_8ebc0ac20a154adfb33a33ccae264b75_81fd135316554f86bb64011ed2293d78': 1, '/dev/shm/joblib_memmapping_folder_433_2ac7c84491fe4825954b38275ea1f5ba_7807ab5e3a8f414da36155f46be7e178': 1, '/dev/shm/joblib_memmapping_folder_433_7824b0685a4c45f495765aab763d91f2_c624d785493f423481c82146859a2105': 1, '/dev/shm/joblib_memmapping_folder_433_285cc7c7d847422fb02498ab92e0ed13_963d8200456646058e342ff8ce5f4663': 1, '/dev/shm/joblib_memmapping_folder_433_b92f467c0321409da4e66dcd84dc5189_ca790bab09b44629a0eeea1f6520692f': 1, '/dev/shm/joblib_memmapping_folder_433_270135cbbb7d4bd097aeebd5f87f6c28_3ab2e51667bc448c949343c940bf483d': 1, '/dev/shm/joblib_memmapping_folder_433_f80ff28bc5ab4b198103c31e79f9e6bb_43b6415241a8428bb3fa28716184c8e0': 1, '/dev/shm/joblib_memmapping_folder_433_37392c7026274629af65f884953f1ea3_04caef61806e499baab4ecb9373cfffb': 1, '/dev/shm/joblib_memmapping_folder_433_5cdb1e42571e466a8f172d9c6d075c0f_ea1c85a58bff460684657449ac48709d': 1, '/dev/shm/joblib_memmapping_folder_433_6cd10d0202664853928e386a881630db_10a6676e03024500890e3d9348c8ef6e': 1, '/dev/shm/joblib_memmapping_folder_433_864413a97bf648e9a4c5afc40e566408_1ddf4fc1291a4a3fa3ee84d8d195e34e': 1, '/dev/shm/joblib_memmapping_folder_433_60656c6d463a46519f2b96d17a1aba06_8c3910a515544bacb67eb9fd4a4c0f8b': 1, '/dev/shm/joblib_memmapping_folder_433_16c09902acd040b288554d378f2999a0_608f798c18bc4438b9e82a2bfe76ff9b': 1, '/dev/shm/joblib_memmapping_folder_433_f6bfea68ba464684904af16a4807c167_19591204e03a47b1b5f3a8843eaa0d47': 1, '/dev/shm/joblib_memmapping_folder_433_31948f8282b24ce0848da757b9261fea_11f58e44e21d42d7a87cea02b55d75a0': 1, '/dev/shm/joblib_memmapping_folder_433_05cb8ae4b74848e880e08089d67a34e2_91d40bab228c40219bdf724001f24425': 1, '/dev/shm/joblib_memmapping_folder_433_a9bbb17c37874e43bd15a8a8837cea97_ed9569b5585b47d1987ff4221db4a0fd': 1, '/dev/shm/joblib_memmapping_folder_433_a2400cf328b04ddfa4c51e925a0e87ad_bbf52a61e21c442098f76ad98c2fa072': 1, '/dev/shm/joblib_memmapping_folder_433_9fda5ab7a31e44d6be6b53cdfc8dd1d5_3aed6e16a3904ea78870f51971ae1d2d': 1, '/dev/shm/joblib_memmapping_folder_433_49531b644bdf4bd192f8801b42cea97f_e805565ed6084f6cb9ca858b3808f28f': 1, '/dev/shm/joblib_memmapping_folder_433_42c9efefe0684db99e6106b7cbe7c517_33114cb31948443ea141660ffa37281c': 1, '/dev/shm/joblib_memmapping_folder_433_c4329350ab6342f692cda2341a94520b_ac84addb80bd4cd4989c9326cb0163f9': 1, '/dev/shm/joblib_memmapping_folder_433_986b5c7dded64e0e91899ee37ee5883f_4c28c7b046e94634bd86c441b91e23a5': 1, '/dev/shm/joblib_memmapping_folder_433_a5611e844fe5461394f6fac9fee2eaa1_f86b9f90ce864c4e84ed856d799354ae': 1}
+  warnings.warn(
