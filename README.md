@@ -108,4 +108,4 @@ To rebuild figures, tables and the report (the report needs pandoc and tectonic)
 
 ## AI use
 
-Opus 4.6 was used extensively for code, analysis, figures and drafting.
+Claude was used for code, analysis, figures and drafting.
