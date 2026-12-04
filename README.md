@@ -2,7 +2,7 @@
 
 A comparison in the style of Caruana and Niculescu-Mizil (2006): seven classic classifiers against **TabICLv2**, a pretrained tabular foundation model, on five clinical risk-prediction tasks from the UCI repository.
 
-**[Read the full report](clinical-classifier-benchmark/final-draft.pdf)**
+**[Read the full report](final-report.pdf)**
 
 ## Setup of the study
 
